@@ -1,4 +1,4 @@
-VERSION ?= v0.4.5
+VERSION ?= v0.4.6
 # Image URL to use all building/pushing image targets
 REGISTRY ?= ghcr.io/azure/gpu-provisioner
 IMG_NAME ?= gpu-provisioner
