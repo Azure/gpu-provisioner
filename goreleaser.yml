@@ -19,8 +19,6 @@ builds:
     goamd64:
       - v2
       - v3
-    flags:
-      - -mod=vendor
     ldflags:
       - -s
       - -w

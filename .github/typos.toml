@@ -15,4 +15,4 @@ extend-ignore-identifiers-re = [
 
 
 [files]
-extend-exclude = ["vendor/", "go.mod"]
+extend-exclude = ["go.mod"]
