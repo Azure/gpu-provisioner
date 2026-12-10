@@ -41,4 +41,4 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           event-type: create-release
-          client-payload: '{"tag": "${{ github.event.inputs.release_version }}"}'
+          client-payload: '{"tag": "${{ github.event.client_payload.tag }}"}'
